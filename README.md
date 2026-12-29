@@ -184,3 +184,10 @@ The application is designed for [Streamlit Community Cloud](https://docs.streaml
 - [Google Gemini API documentation](https://ai.google.dev/gemini-api/docs)
 - [Streamlit documentation](https://docs.streamlit.io/)
 - [Pydantic documentation](https://docs.pydantic.dev/)
+
+## Live Demo
+
+[Launch GeoLens AI](https://geolens-ai-warda.streamlit.app/)
+
+GeoLens AI is deployed on Streamlit Community Cloud. The hosted dashboard and bilingual AI functionality have been successfully smoke-tested.
+
