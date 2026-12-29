@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local variants may contain credentials
+.env.*
+!.env.example
+
+# Private key files, service accounts and local backup copies
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*service-account*.json
+secrets.toml
+.streamlit/secrets.toml.*
+.envrc.*

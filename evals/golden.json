@@ -1,0 +1,428 @@
+[
+  {
+    "query": "What was the average temperature in Karachi in June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 32.0
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "June 2024 mein Karachi ka ausat darja hararat kya tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 32.0
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "What was Lahore's highest temperature in April 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-04-01",
+      "end_date": "2024-04-30",
+      "operation": "maximum",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 37.2
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "April 2024 mein Lahore mein sab se zyada temperature kitna tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-04-01",
+      "end_date": "2024-04-30",
+      "operation": "maximum",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 37.2
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "What was the minimum temperature in Islamabad in September 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Islamabad"
+      ],
+      "start_date": "2024-09-01",
+      "end_date": "2024-09-30",
+      "operation": "minimum",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Islamabad": 23.0
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "September 2024 mein Islamabad ka sab se kam darja hararat kya tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Islamabad"
+      ],
+      "start_date": "2024-09-01",
+      "end_date": "2024-09-30",
+      "operation": "minimum",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Islamabad": 23.0
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "Which dates were coldest in Karachi in June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "coldest",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 28.4
+      },
+      "dates": {
+        "Karachi": [
+          "2024-06-07",
+          "2024-06-08"
+        ]
+      },
+      "leaders": []
+    }
+  },
+  {
+    "query": "June 2024 mein Karachi ke sab se thanday din kaun se thay?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "coldest",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 28.4
+      },
+      "dates": {
+        "Karachi": [
+          "2024-06-07",
+          "2024-06-08"
+        ]
+      },
+      "leaders": []
+    }
+  },
+  {
+    "query": "When was Islamabad's hottest day in June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Islamabad"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "hottest",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Islamabad": 43.3
+      },
+      "dates": {
+        "Islamabad": [
+          "2024-06-17"
+        ]
+      },
+      "leaders": []
+    }
+  },
+  {
+    "query": "Islamabad mein June 2024 ka sab se garam din kab tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Islamabad"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "hottest",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Islamabad": 43.3
+      },
+      "dates": {
+        "Islamabad": [
+          "2024-06-17"
+        ]
+      },
+      "leaders": []
+    }
+  },
+  {
+    "query": "How many days in Lahore exceeded 40°C in June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "days_above",
+      "threshold_c": 40,
+      "threshold_metric": "max"
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 20
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "June 2024 mein Lahore mein kitne din 40°C se zyada garmi thi?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "days_above",
+      "threshold_c": 40,
+      "threshold_metric": "max"
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 20
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "Compare the average temperature of Karachi, Lahore and Islamabad in June 2024.",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi",
+        "Lahore",
+        "Islamabad"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 32.0,
+        "Lahore": 34.81,
+        "Islamabad": 32.81
+      },
+      "dates": {},
+      "leaders": [
+        "Lahore"
+      ]
+    }
+  },
+  {
+    "query": "June 2024 mein Karachi, Lahore aur Islamabad ka ausat temperature compare karein.",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Karachi",
+        "Lahore",
+        "Islamabad"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 32.0,
+        "Lahore": 34.81,
+        "Islamabad": 32.81
+      },
+      "dates": {},
+      "leaders": [
+        "Lahore"
+      ]
+    }
+  },
+  {
+    "query": "What was the mean temperature in Lahore on 1 June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-01",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 35.9
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "1 June 2024 ko Lahore mein ausat temperature kitna tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Lahore"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-01",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "outcome": {
+      "values": {
+        "Lahore": 35.9
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "How many days had a daily mean above 32°C in Karachi in June 2024?",
+    "expected": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "days_above",
+      "threshold_c": 32,
+      "threshold_metric": "mean"
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 11
+      },
+      "dates": {},
+      "leaders": []
+    }
+  },
+  {
+    "query": "June 2024 mein Karachi ka rozana ausat temperature kitne din 32°C se zyada tha?",
+    "expected": {
+      "status": "ready",
+      "language": "roman_urdu",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-30",
+      "operation": "days_above",
+      "threshold_c": 32,
+      "threshold_metric": "mean"
+    },
+    "outcome": {
+      "values": {
+        "Karachi": 11
+      },
+      "dates": {},
+      "leaders": []
+    }
+  }
+]

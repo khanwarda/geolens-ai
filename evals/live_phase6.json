@@ -1,0 +1,1220 @@
+{
+  "mode": "live",
+  "model": "gemini-3.1-flash-lite",
+  "started_utc": "2026-12-28T08:04:25.717770+00:00",
+  "smoke": {
+    "case_id": "smoke",
+    "query": "What was the daily mean temperature in Karachi on 1 June 2024?",
+    "expected_intent": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi"
+      ],
+      "operation": "average",
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-01",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "expected_outcome": {
+      "values": {
+        "Karachi": 33.2
+      },
+      "dates": {},
+      "leaders": []
+    },
+    "actual_intent": {
+      "status": "ready",
+      "language": "english",
+      "cities": [
+        "Karachi"
+      ],
+      "start_date": "2024-06-01",
+      "end_date": "2024-06-01",
+      "operation": "average",
+      "threshold_c": null,
+      "threshold_metric": null
+    },
+    "actual_outcome": {
+      "values": {
+        "Karachi": 33.2
+      },
+      "dates": {},
+      "leaders": []
+    },
+    "answer": "Average temperature · 2024-06-01\nKarachi — 33.20 °C",
+    "intent_correct": true,
+    "numerical_correct": true,
+    "language_consistent": true,
+    "api_error": null,
+    "status": "pass",
+    "usage": {
+      "input_tokens": 328,
+      "output_tokens": 91,
+      "total_tokens": 419,
+      "model_version_matches": true
+    }
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "query": "What was the average temperature in Karachi in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 32.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 32.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Average temperature · 2024-06-01 to 2024-06-30\nKarachi — 32.00 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Average temperature · 2024-06-01 to 2024-06-30\nKarachi — 32.00 °C",
+      "request_utc": "2026-12-28T08:13:29.253712+00:00",
+      "latency_ms": 767.38,
+      "response_utc": "2026-12-28T08:13:30.021124+00:00",
+      "usage": {
+        "input_tokens": 325,
+        "output_tokens": 73,
+        "thinking_tokens": null,
+        "total_tokens": 398
+      },
+      "model_version_matches": true,
+      "case_ms": 900.05
+    },
+    {
+      "case_id": 2,
+      "query": "June 2024 mein Karachi ka ausat darja hararat kya tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 32.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 32.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Ausat temperature · 2024-06-01 se 2024-06-30\nKarachi — 32.00 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Ausat temperature · 2024-06-01 se 2024-06-30\nKarachi — 32.00 °C",
+      "request_utc": "2026-12-28T08:13:35.117292+00:00",
+      "latency_ms": 722.09,
+      "response_utc": "2026-12-28T08:13:35.839408+00:00",
+      "usage": {
+        "input_tokens": 328,
+        "output_tokens": 75,
+        "thinking_tokens": null,
+        "total_tokens": 403
+      },
+      "model_version_matches": true,
+      "case_ms": 765.85
+    },
+    {
+      "case_id": 3,
+      "query": "What was Lahore's highest temperature in April 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-04-01",
+        "end_date": "2024-04-30",
+        "operation": "maximum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 37.2
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-04-01",
+        "end_date": "2024-04-30",
+        "operation": "maximum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 37.2
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Highest temperature · 2024-04-01 to 2024-04-30\nLahore — 37.20 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Highest temperature · 2024-04-01 to 2024-04-30\nLahore — 37.20 °C",
+      "request_utc": "2026-12-28T08:13:40.882563+00:00",
+      "latency_ms": 793.88,
+      "response_utc": "2026-12-28T08:13:41.676468+00:00",
+      "usage": {
+        "input_tokens": 325,
+        "output_tokens": 91,
+        "thinking_tokens": null,
+        "total_tokens": 416
+      },
+      "model_version_matches": true,
+      "case_ms": 826.64
+    },
+    {
+      "case_id": 4,
+      "query": "April 2024 mein Lahore mein sab se zyada temperature kitna tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-04-01",
+        "end_date": "2024-04-30",
+        "operation": "maximum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 37.2
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": null,
+      "actual_outcome": null,
+      "answer": null,
+      "intent_correct": null,
+      "numerical_correct": null,
+      "language_consistent": null,
+      "api_error": "http_504",
+      "status": "error",
+      "expected_answer": "Sab se zyada temperature · 2024-04-01 se 2024-04-30\nLahore — 37.20 °C",
+      "request_utc": "2026-12-28T08:13:46.711704+00:00",
+      "latency_ms": 14908.86,
+      "response_utc": "2026-12-28T08:14:01.620599+00:00",
+      "reason": "Gemini is temporarily unavailable. Please try later.",
+      "case_ms": 14928.23
+    },
+    {
+      "case_id": 5,
+      "query": "What was the minimum temperature in Islamabad in September 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "operation": "minimum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Islamabad": 23.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": null,
+      "actual_outcome": null,
+      "answer": null,
+      "intent_correct": null,
+      "numerical_correct": null,
+      "language_consistent": null,
+      "api_error": "http_504",
+      "status": "error",
+      "expected_answer": "Lowest temperature · 2024-09-01 to 2024-09-30\nIslamabad — 23.00 °C",
+      "request_utc": "2026-12-28T08:14:34.193201+00:00",
+      "latency_ms": 14552.12,
+      "response_utc": "2026-12-28T08:14:48.745358+00:00",
+      "reason": "Gemini is temporarily unavailable. Please try later.",
+      "case_ms": 14641.14
+    },
+    {
+      "case_id": 6,
+      "query": "September 2024 mein Islamabad ka sab se kam darja hararat kya tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "operation": "minimum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Islamabad": 23.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "operation": "minimum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Islamabad": 23.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Sab se kam temperature · 2024-09-01 se 2024-09-30\nIslamabad — 23.00 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Sab se kam temperature · 2024-09-01 se 2024-09-30\nIslamabad — 23.00 °C",
+      "request_utc": "2026-12-28T08:14:53.780325+00:00",
+      "latency_ms": 1202.88,
+      "response_utc": "2026-12-28T08:14:54.983230+00:00",
+      "usage": {
+        "input_tokens": 329,
+        "output_tokens": 93,
+        "thinking_tokens": null,
+        "total_tokens": 422
+      },
+      "model_version_matches": true,
+      "case_ms": 1253.62
+    },
+    {
+      "case_id": 7,
+      "query": "Which dates were coldest in Karachi in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "coldest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 28.4
+        },
+        "dates": {
+          "Karachi": [
+            "2024-06-07",
+            "2024-06-08"
+          ]
+        },
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "coldest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 28.4
+        },
+        "dates": {
+          "Karachi": [
+            "2024-06-07",
+            "2024-06-08"
+          ]
+        },
+        "leaders": []
+      },
+      "answer": "Coldest dates · 2024-06-01 to 2024-06-30\nKarachi — 28.40 °C (2024-06-07, 2024-06-08)",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Coldest dates · 2024-06-01 to 2024-06-30\nKarachi — 28.40 °C (2024-06-07, 2024-06-08)",
+      "request_utc": "2026-12-28T08:15:00.027161+00:00",
+      "latency_ms": 854.86,
+      "response_utc": "2026-12-28T08:15:00.882047+00:00",
+      "usage": {
+        "input_tokens": 324,
+        "output_tokens": 92,
+        "thinking_tokens": null,
+        "total_tokens": 416
+      },
+      "model_version_matches": true,
+      "case_ms": 884.41
+    },
+    {
+      "case_id": 8,
+      "query": "June 2024 mein Karachi ke sab se thanday din kaun se thay?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "coldest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 28.4
+        },
+        "dates": {
+          "Karachi": [
+            "2024-06-07",
+            "2024-06-08"
+          ]
+        },
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "coldest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 28.4
+        },
+        "dates": {
+          "Karachi": [
+            "2024-06-07",
+            "2024-06-08"
+          ]
+        },
+        "leaders": []
+      },
+      "answer": "Sab se thanday din · 2024-06-01 se 2024-06-30\nKarachi — 28.40 °C (2024-06-07, 2024-06-08)",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Sab se thanday din · 2024-06-01 se 2024-06-30\nKarachi — 28.40 °C (2024-06-07, 2024-06-08)",
+      "request_utc": "2026-12-28T08:15:05.912449+00:00",
+      "latency_ms": 1270.79,
+      "response_utc": "2026-12-28T08:15:07.183260+00:00",
+      "usage": {
+        "input_tokens": 328,
+        "output_tokens": 94,
+        "thinking_tokens": null,
+        "total_tokens": 422
+      },
+      "model_version_matches": true,
+      "case_ms": 1306.57
+    },
+    {
+      "case_id": 9,
+      "query": "When was Islamabad's hottest day in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "hottest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Islamabad": 43.3
+        },
+        "dates": {
+          "Islamabad": [
+            "2024-06-17"
+          ]
+        },
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "hottest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Islamabad": 43.3
+        },
+        "dates": {
+          "Islamabad": [
+            "2024-06-17"
+          ]
+        },
+        "leaders": []
+      },
+      "answer": "Hottest dates · 2024-06-01 to 2024-06-30\nIslamabad — 43.30 °C (2024-06-17)",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Hottest dates · 2024-06-01 to 2024-06-30\nIslamabad — 43.30 °C (2024-06-17)",
+      "request_utc": "2026-12-28T08:15:12.229670+00:00",
+      "latency_ms": 738.66,
+      "response_utc": "2026-12-28T08:15:12.968360+00:00",
+      "usage": {
+        "input_tokens": 325,
+        "output_tokens": 92,
+        "thinking_tokens": null,
+        "total_tokens": 417
+      },
+      "model_version_matches": true,
+      "case_ms": 774.28
+    },
+    {
+      "case_id": 10,
+      "query": "Islamabad mein June 2024 ka sab se garam din kab tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "hottest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Islamabad": 43.3
+        },
+        "dates": {
+          "Islamabad": [
+            "2024-06-17"
+          ]
+        },
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "hottest",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Islamabad": 43.3
+        },
+        "dates": {
+          "Islamabad": [
+            "2024-06-17"
+          ]
+        },
+        "leaders": []
+      },
+      "answer": "Sab se garam din · 2024-06-01 se 2024-06-30\nIslamabad — 43.30 °C (2024-06-17)",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Sab se garam din · 2024-06-01 se 2024-06-30\nIslamabad — 43.30 °C (2024-06-17)",
+      "request_utc": "2026-12-28T08:15:18.034159+00:00",
+      "latency_ms": 1165.82,
+      "response_utc": "2026-12-28T08:15:19.200058+00:00",
+      "usage": {
+        "input_tokens": 327,
+        "output_tokens": 76,
+        "thinking_tokens": null,
+        "total_tokens": 403
+      },
+      "model_version_matches": true,
+      "case_ms": 1241.5
+    },
+    {
+      "case_id": 11,
+      "query": "How many days in Lahore exceeded 40°C in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 40,
+        "threshold_metric": "max"
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 20
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 40.0,
+        "threshold_metric": "max"
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 20
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Days with daily high above 40 °C · 2024-06-01 to 2024-06-30\nLahore — 20 days",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Days with daily high above 40 °C · 2024-06-01 to 2024-06-30\nLahore — 20 days",
+      "request_utc": "2026-12-28T08:15:24.255136+00:00",
+      "latency_ms": 5498.9,
+      "response_utc": "2026-12-28T08:15:29.754060+00:00",
+      "usage": {
+        "input_tokens": 329,
+        "output_tokens": 97,
+        "thinking_tokens": null,
+        "total_tokens": 426
+      },
+      "model_version_matches": true,
+      "case_ms": 5538.91
+    },
+    {
+      "case_id": 12,
+      "query": "June 2024 mein Lahore mein kitne din 40°C se zyada garmi thi?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 40,
+        "threshold_metric": "max"
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 20
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 40.0,
+        "threshold_metric": "max"
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 20
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Jin dinon mein rozana maximum 40 °C se zyada tha · 2024-06-01 se 2024-06-30\nLahore — 20 din",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Jin dinon mein rozana maximum 40 °C se zyada tha · 2024-06-01 se 2024-06-30\nLahore — 20 din",
+      "request_utc": "2026-12-28T08:15:34.798752+00:00",
+      "latency_ms": 2246.39,
+      "response_utc": "2026-12-28T08:15:37.045170+00:00",
+      "usage": {
+        "input_tokens": 334,
+        "output_tokens": 102,
+        "thinking_tokens": null,
+        "total_tokens": 436
+      },
+      "model_version_matches": true,
+      "case_ms": 2283.27
+    },
+    {
+      "case_id": 13,
+      "query": "Compare the average temperature of Karachi, Lahore and Islamabad in June 2024.",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi",
+          "Lahore",
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 32.0,
+          "Lahore": 34.81,
+          "Islamabad": 32.81
+        },
+        "dates": {},
+        "leaders": [
+          "Lahore"
+        ]
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi",
+          "Lahore",
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 32.0,
+          "Lahore": 34.81,
+          "Islamabad": 32.81
+        },
+        "dates": {},
+        "leaders": [
+          "Lahore"
+        ]
+      },
+      "answer": "Average temperature · 2024-06-01 to 2024-06-30\nKarachi — 32.00 °C\nLahore — 34.81 °C\nIslamabad — 32.81 °C\nHighest — Lahore",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Average temperature · 2024-06-01 to 2024-06-30\nKarachi — 32.00 °C\nLahore — 34.81 °C\nIslamabad — 32.81 °C\nHighest — Lahore",
+      "request_utc": "2026-12-28T08:15:42.094013+00:00",
+      "latency_ms": 807.36,
+      "response_utc": "2026-12-28T08:15:42.901394+00:00",
+      "usage": {
+        "input_tokens": 328,
+        "output_tokens": 99,
+        "thinking_tokens": null,
+        "total_tokens": 427
+      },
+      "model_version_matches": true,
+      "case_ms": 875.77
+    },
+    {
+      "case_id": 14,
+      "query": "June 2024 mein Karachi, Lahore aur Islamabad ka ausat temperature compare karein.",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi",
+          "Lahore",
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 32.0,
+          "Lahore": 34.81,
+          "Islamabad": 32.81
+        },
+        "dates": {},
+        "leaders": [
+          "Lahore"
+        ]
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi",
+          "Lahore",
+          "Islamabad"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 32.0,
+          "Lahore": 34.81,
+          "Islamabad": 32.81
+        },
+        "dates": {},
+        "leaders": [
+          "Lahore"
+        ]
+      },
+      "answer": "Ausat temperature · 2024-06-01 se 2024-06-30\nKarachi — 32.00 °C\nLahore — 34.81 °C\nIslamabad — 32.81 °C\nSab se zyada — Lahore",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Ausat temperature · 2024-06-01 se 2024-06-30\nKarachi — 32.00 °C\nLahore — 34.81 °C\nIslamabad — 32.81 °C\nSab se zyada — Lahore",
+      "request_utc": "2026-12-28T08:15:47.972341+00:00",
+      "latency_ms": 895.72,
+      "response_utc": "2026-12-28T08:15:48.868106+00:00",
+      "usage": {
+        "input_tokens": 330,
+        "output_tokens": 102,
+        "thinking_tokens": null,
+        "total_tokens": 432
+      },
+      "model_version_matches": true,
+      "case_ms": 942.23
+    },
+    {
+      "case_id": 15,
+      "query": "What was the mean temperature in Lahore on 1 June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-01",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 35.9
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-01",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 35.9
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Average temperature · 2024-06-01\nLahore — 35.90 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Average temperature · 2024-06-01\nLahore — 35.90 °C",
+      "request_utc": "2026-12-28T08:15:53.959021+00:00",
+      "latency_ms": 903.12,
+      "response_utc": "2026-12-28T08:15:54.862191+00:00",
+      "usage": {
+        "input_tokens": 327,
+        "output_tokens": 73,
+        "thinking_tokens": null,
+        "total_tokens": 400
+      },
+      "model_version_matches": true,
+      "case_ms": 961.98
+    },
+    {
+      "case_id": 16,
+      "query": "1 June 2024 ko Lahore mein ausat temperature kitna tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-01",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 35.9
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-01",
+        "operation": "average",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 35.9
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Ausat temperature · 2024-06-01\nLahore — 35.90 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Ausat temperature · 2024-06-01\nLahore — 35.90 °C",
+      "request_utc": "2026-12-28T08:15:59.910396+00:00",
+      "latency_ms": 818.16,
+      "response_utc": "2026-12-28T08:16:00.728586+00:00",
+      "usage": {
+        "input_tokens": 327,
+        "output_tokens": 93,
+        "thinking_tokens": null,
+        "total_tokens": 420
+      },
+      "model_version_matches": true,
+      "case_ms": 873.06
+    },
+    {
+      "case_id": 17,
+      "query": "How many days had a daily mean above 32°C in Karachi in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 32,
+        "threshold_metric": "mean"
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 11
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": null,
+      "actual_outcome": null,
+      "answer": null,
+      "intent_correct": null,
+      "numerical_correct": null,
+      "language_consistent": null,
+      "api_error": "connection_error",
+      "status": "error",
+      "expected_answer": "Days with daily mean above 32 °C · 2024-06-01 to 2024-06-30\nKarachi — 11 days",
+      "request_utc": "2026-12-28T08:16:05.784355+00:00",
+      "latency_ms": 15040.34,
+      "response_utc": "2026-12-28T08:16:20.824731+00:00",
+      "reason": "Could not connect to Gemini. Try later or use manual filters.",
+      "case_ms": 15060.09
+    },
+    {
+      "case_id": 18,
+      "query": "June 2024 mein Karachi ka rozana ausat temperature kitne din 32°C se zyada tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 32,
+        "threshold_metric": "mean"
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 11
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 32.0,
+        "threshold_metric": "mean"
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 11
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Jin dinon mein rozana ausat 32 °C se zyada tha · 2024-06-01 se 2024-06-30\nKarachi — 11 din",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "expected_answer": "Jin dinon mein rozana ausat 32 °C se zyada tha · 2024-06-01 se 2024-06-30\nKarachi — 11 din",
+      "request_utc": "2026-12-28T08:16:26.388286+00:00",
+      "latency_ms": 801.34,
+      "response_utc": "2026-12-28T08:16:27.189659+00:00",
+      "usage": {
+        "input_tokens": 337,
+        "output_tokens": 82,
+        "thinking_tokens": null,
+        "total_tokens": 419
+      },
+      "model_version_matches": true,
+      "case_ms": 901.63
+    }
+  ],
+  "updated_utc": "2026-12-28T08:16:27.210246+00:00",
+  "golden_summary": {
+    "pass": 15,
+    "fail": 0,
+    "error": 3,
+    "not_run": 0
+  },
+  "reference_note": "Expected text from pre-run offline templates on verified ERA5 records. Numerical targets, dates and leaders from evals/golden.json.",
+  "user_confirmed_limits": {
+    "tier": "Free",
+    "rpm": 15,
+    "tpm": 250000,
+    "rpd": 500
+  },
+  "golden_run": {
+    "started_utc": "2026-12-28T08:16:26.301532+00:00",
+    "rpm": 15,
+    "tpm": 250000,
+    "request_budget": 1,
+    "pause_seconds": 5.0,
+    "weather": "saved Open-Meteo ERA5"
+  },
+  "previous_segments": [
+    {
+      "started_utc": "2026-12-28T08:13:29.176873+00:00",
+      "rpm": 15,
+      "tpm": 250000,
+      "request_budget": 18,
+      "pause_seconds": 5.0,
+      "weather": "saved Open-Meteo ERA5"
+    },
+    {
+      "started_utc": "2026-12-28T08:14:34.101450+00:00",
+      "rpm": 15,
+      "tpm": 250000,
+      "request_budget": 14,
+      "pause_seconds": 5.0,
+      "weather": "saved Open-Meteo ERA5"
+    }
+  ],
+  "live_metrics": {
+    "english": {
+      "attempted": 9,
+      "passed": 7,
+      "accuracy_pct": 77.78,
+      "numerical_matches": 7,
+      "language_matches": 7,
+      "exact_text_matches": 7,
+      "api_errors": 2,
+      "median_ms": 854.86,
+      "mean_ms": 4439.62,
+      "mean_case_ms": 4495.92,
+      "input_tokens": 2283,
+      "output_tokens": 617,
+      "total_tokens": 2900
+    },
+    "roman_urdu": {
+      "attempted": 9,
+      "passed": 8,
+      "accuracy_pct": 88.89,
+      "numerical_matches": 8,
+      "language_matches": 8,
+      "exact_text_matches": 8,
+      "api_errors": 1,
+      "median_ms": 1165.82,
+      "mean_ms": 2670.23,
+      "mean_case_ms": 2721.77,
+      "input_tokens": 2640,
+      "output_tokens": 717,
+      "total_tokens": 3357
+    },
+    "all": {
+      "attempted": 18,
+      "passed": 15,
+      "accuracy_pct": 83.33,
+      "numerical_matches": 15,
+      "language_matches": 15,
+      "exact_text_matches": 15,
+      "api_errors": 3,
+      "median_ms": 899.42,
+      "mean_ms": 3554.93,
+      "mean_case_ms": 3608.85,
+      "input_tokens": 4923,
+      "output_tokens": 1334,
+      "total_tokens": 6257
+    }
+  },
+  "minimum_observed_pause_seconds": 5.030402
+}

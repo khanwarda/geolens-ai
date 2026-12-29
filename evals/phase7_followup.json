@@ -1,0 +1,241 @@
+{
+  "mode": "targeted_live_follow_up",
+  "baseline": "live_phase6.json",
+  "model": "gemini-3.1-flash-lite",
+  "started_utc": "2026-12-28T08:22:18.083082+00:00",
+  "cases": [
+    {
+      "case_id": 4,
+      "query": "April 2024 mein Lahore mein sab se zyada temperature kitna tha?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-04-01",
+        "end_date": "2024-04-30",
+        "operation": "maximum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Lahore": 37.2
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "roman_urdu",
+        "cities": [
+          "Lahore"
+        ],
+        "start_date": "2024-04-01",
+        "end_date": "2024-04-30",
+        "operation": "maximum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Lahore": 37.2
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Sab se zyada temperature · 2024-04-01 se 2024-04-30\nLahore — 37.20 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "original_error": "http_504",
+      "expected_answer": "Sab se zyada temperature · 2024-04-01 se 2024-04-30\nLahore — 37.20 °C",
+      "attempts": [
+        {
+          "attempt": 1,
+          "request_utc": "2026-12-28T08:22:18.176824+00:00",
+          "latency_ms": 886.18,
+          "response_utc": "2026-12-28T08:22:19.063038+00:00",
+          "usage": {
+            "input_tokens": 328,
+            "output_tokens": 93,
+            "thinking_tokens": null,
+            "total_tokens": 421
+          },
+          "model_version_matches": true
+        }
+      ],
+      "request_utc": "2026-12-28T08:22:18.176824+00:00",
+      "response_utc": "2026-12-28T08:22:19.063038+00:00",
+      "latency_ms": 886.18,
+      "usage": {
+        "input_tokens": 328,
+        "output_tokens": 93,
+        "thinking_tokens": null,
+        "total_tokens": 421
+      },
+      "model_version_matches": true,
+      "case_ms": 1002.81
+    },
+    {
+      "case_id": 5,
+      "query": "What was the minimum temperature in Islamabad in September 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "operation": "minimum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "expected_outcome": {
+        "values": {
+          "Islamabad": 23.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Islamabad"
+        ],
+        "start_date": "2024-09-01",
+        "end_date": "2024-09-30",
+        "operation": "minimum",
+        "threshold_c": null,
+        "threshold_metric": null
+      },
+      "actual_outcome": {
+        "values": {
+          "Islamabad": 23.0
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Lowest temperature · 2024-09-01 to 2024-09-30\nIslamabad — 23.00 °C",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "original_error": "http_504",
+      "expected_answer": "Lowest temperature · 2024-09-01 to 2024-09-30\nIslamabad — 23.00 °C",
+      "attempts": [
+        {
+          "attempt": 1,
+          "request_utc": "2026-12-28T08:22:24.108725+00:00",
+          "latency_ms": 789.76,
+          "response_utc": "2026-12-28T08:22:24.898511+00:00",
+          "usage": {
+            "input_tokens": 325,
+            "output_tokens": 91,
+            "thinking_tokens": null,
+            "total_tokens": 416
+          },
+          "model_version_matches": true
+        }
+      ],
+      "request_utc": "2026-12-28T08:22:24.108725+00:00",
+      "response_utc": "2026-12-28T08:22:24.898511+00:00",
+      "latency_ms": 789.76,
+      "usage": {
+        "input_tokens": 325,
+        "output_tokens": 91,
+        "thinking_tokens": null,
+        "total_tokens": 416
+      },
+      "model_version_matches": true,
+      "case_ms": 825.36
+    },
+    {
+      "case_id": 17,
+      "query": "How many days had a daily mean above 32°C in Karachi in June 2024?",
+      "expected_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 32,
+        "threshold_metric": "mean"
+      },
+      "expected_outcome": {
+        "values": {
+          "Karachi": 11
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "actual_intent": {
+        "status": "ready",
+        "language": "english",
+        "cities": [
+          "Karachi"
+        ],
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-30",
+        "operation": "days_above",
+        "threshold_c": 32.0,
+        "threshold_metric": "mean"
+      },
+      "actual_outcome": {
+        "values": {
+          "Karachi": 11
+        },
+        "dates": {},
+        "leaders": []
+      },
+      "answer": "Days with daily mean above 32 °C · 2024-06-01 to 2024-06-30\nKarachi — 11 days",
+      "intent_correct": true,
+      "numerical_correct": true,
+      "language_consistent": true,
+      "api_error": null,
+      "status": "pass",
+      "original_error": "connection_error",
+      "expected_answer": "Days with daily mean above 32 °C · 2024-06-01 to 2024-06-30\nKarachi — 11 days",
+      "attempts": [
+        {
+          "attempt": 1,
+          "request_utc": "2026-12-28T08:22:29.935033+00:00",
+          "latency_ms": 9381.07,
+          "response_utc": "2026-12-28T08:22:39.316131+00:00",
+          "usage": {
+            "input_tokens": 333,
+            "output_tokens": 97,
+            "thinking_tokens": null,
+            "total_tokens": 430
+          },
+          "model_version_matches": true
+        }
+      ],
+      "request_utc": "2026-12-28T08:22:29.935033+00:00",
+      "response_utc": "2026-12-28T08:22:39.316131+00:00",
+      "latency_ms": 9381.07,
+      "usage": {
+        "input_tokens": 333,
+        "output_tokens": 97,
+        "thinking_tokens": null,
+        "total_tokens": 430
+      },
+      "model_version_matches": true,
+      "case_ms": 9421.29
+    }
+  ],
+  "weather": "saved Open-Meteo ERA5",
+  "max_retries": 2,
+  "updated_utc": "2026-12-28T08:22:39.341216+00:00",
+  "attempt_count": 3,
+  "passed": 3
+}
